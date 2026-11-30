@@ -47,8 +47,8 @@
       </p>
       <p>The task consists of two subtasks:</p>
       <ol style="padding-left: 1.5rem; margin-top: 0.5rem;">
-        <li>Binary classification: determine whether a sentence contains no persuasion techniques or at least one.</li>
-        <li>Multi-label classification: identify the persuasion techniques present in each sentence.</li>
+        <li><strong>Binary classification</strong>: determine whether a sentence contains no persuasion techniques or at least one.</li>
+        <li><strong>Multi-label classification</strong>: identify the persuasion techniques present in each sentence.</li>
       </ol>
       <p>Languages covered:</p>
       <ul style="padding-left: 1.5rem; margin-top: 0.5rem;">
@@ -62,6 +62,51 @@
         <li>Parliamentary debates</li>
         <li>Disinformation-related social media posts</li>
       </ul>
+      <h3 style="margin: 1rem 0 0.5rem 0; font-size: 1.05rem;">Submission and Evaluation Details</h3>
+      <p>
+        Participants may join both subtasks or only one of them. Analogously, it is not mandatory to submit responses for all
+        languages. Up to max. 5 system responses per language are allowed. The comparison of participant systems will be
+        provided on the web page of the shared task after the test phase ends.
+      </p>
+      <p>Test data will be available on this website or will be sent via email on 21 December 2026, as specified on the <a href="dates.html">Dates</a> page.</p>
+      <h4 style="margin: 1rem 0 0.5rem 0; font-size: 1rem;">Evaluation</h4>
+      <p>
+        Evaluation is carried out on the system response returned by the participants for the test corpora. The following
+        metrics will be used as official metrics for ranking participant system responses:
+      </p>
+      <ul style="padding-left: 1.5rem; margin-top: 0.5rem;">
+        <li>Subtask 1 (detection): <em>F1</em></li>
+        <li>Subtask 2 (classification): <em>macro and micro F1</em></li>
+      </ul>
+      <h3 style="margin: 1rem 0 0.5rem 0; font-size: 1.05rem;">Formats</h3>
+      <h4 style="margin: 1rem 0 0.5rem 0; font-size: 1rem;">Source Documents</h4>
+      <p>
+        The files containing the source documents will use UTF-8 encoding and will have a name starting with the 2-letter
+        encoding of the language (capitalized), followed by an underscore and a unique identifier.
+      </p>
+      <h4 style="margin: 1rem 0 0.5rem 0; font-size: 1rem;">Submission Files</h4>
+      <p>
+        Below is information about the submission files that need to be provided by all teams that want to participate in the
+        shared task and are registered for it. Submission files will include predictions made on test data.
+      </p>
+      <p>
+        For Subtask 1, the submission file contains lines, where each line consists of four tab-delimited elements:
+      </p>
+      <pre style="background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 8px; padding: 0.75rem;">documentID	start	end	persuasion_flag</pre>
+      <p>
+        where <em>persuasion_flag</em> indicates whether the text fragment starting at <em>start</em> and ending at <em>end</em>
+        character position in the document <em>documentID</em> contains at least one persuasion technique.
+      </p>
+      <p>
+        For Subtask 2, the submission file contains lines, where each line consists of three or more tab-delimited elements
+        in the following format:
+      </p>
+      <pre style="background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 8px; padding: 0.75rem;">documentID	start	end	pt1	....	ptN</pre>
+      <p>
+        where <em>pt1</em>, ... <em>ptN</em> is a list of N labels (might be empty) corresponding to persuasion techniques
+        present in the text fragment starting at <em>start</em> and ending at <em>end</em> character position in the document
+        <em>documentID</em>.
+      </p>
     </section>
 
     <section id="registration">

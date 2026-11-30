@@ -54,6 +54,36 @@
         <li>English</li>
         <li>Surprise language/s for test data</li>
       </ul>
+      <h3 style="margin: 1rem 0 0.5rem 0; font-size: 1.05rem;">Submission and Evaluation Details</h3>
+      <p>
+        It is not mandatory to submit responses for all languages. Up to max. 5 system responses per language are allowed.
+        The comparison of participant systems will be provided on the web page of the shared task after the test phase ends.
+      </p>
+      <p>The official evaluation metric will be F1-score for the disinformation class.</p>
+      <p>Test data will be available on this website or will be sent via email on 21 December 2026, as specified on the <a href="dates.html">Dates</a> page.</p>
+      <h3 style="margin: 1rem 0 0.5rem 0; font-size: 1.05rem;">Formats</h3>
+      <h4 style="margin: 1rem 0 0.5rem 0; font-size: 1rem;">Source Documents</h4>
+      <p>
+        Files containing the source documents (test data) will be encoded in UTF-8. Each file will be named using a two-letter
+        language code (uppercase), followed by an underscore and a unique identifier.
+      </p>
+      <h4 style="margin: 1rem 0 0.5rem 0; font-size: 1rem;">Submission Files</h4>
+      <p>
+        The following requirements apply to submission files provided by all teams registered to participate in the shared
+        task. Submission files must contain predictions for the test data.
+      </p>
+      <p>
+        Each submission file must be a UTF-8-encoded, tab-separated values (TSV) file containing two columns:
+      </p>
+      <pre style="background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 8px; padding: 0.75rem;">documentID	disinformation_flag</pre>
+      <p>where:</p>
+      <ul style="padding-left: 1.5rem; margin-top: 0.5rem;">
+        <li><code>documentID</code> identifies the corresponding article and must match the ID provided in the test data.</li>
+        <li><code>disinformation_flag</code> indicates whether the article is classified as disinformation (<code>1</code>) or credible information (<code>0</code>).</li>
+      </ul>
+      <p>
+        The file must include a header row with columns named <code>documentID</code> and <code>disinformation_flag</code>.
+      </p>
     </section>
 
     <section id="registration">
